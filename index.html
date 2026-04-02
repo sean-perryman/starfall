@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Starfall — Cursor demo game</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="frame">
+      <header class="hud">
+        <span class="hud-label">Score</span>
+        <span id="score" class="hud-value">0</span>
+        <span id="buffs" class="hud-buffs" aria-live="polite"></span>
+        <span class="hud-spacer"></span>
+        <button type="button" id="music-btn" class="music-toggle" aria-pressed="false" title="Mute sound (M)">
+          Sound
+        </button>
+        <span class="hud-hint">← → · Space · M</span>
+      </header>
+      <canvas id="game" width="480" height="640" aria-label="Game canvas"></canvas>
+      <div id="overlay" class="overlay">
+        <h1 id="overlay-title">Starfall</h1>
+        <p id="overlay-msg" class="overlay-msg">Collect stars, grab cyan (speed) and purple (gun) pickups, and shoot rocks with Space.</p>
+        <button id="start-btn" type="button" class="btn">Play</button>
+      </div>
+    </div>
+    <script src="game.js"></script>
+  </body>
+</html>
